@@ -1,0 +1,10 @@
+body{margin:0;font-family:Poppins,Arial,sans-serif;background:#000;color:#fff;}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:10px 40px;background:#111;}
+.logo span{color:#e00000;}
+ul{list-style:none;display:flex;gap:20px;}
+a{color:#fff;text-decoration:none;}
+.btn-red{background:#e00000;border:none;padding:10px 20px;color:#fff;cursor:pointer;}
+.page-hero{background-size:cover;background-position:center;height:60vh;display:flex;align-items:center;justify-content:center;}
+.overlay-dark{background:rgba(0,0,0,.6);padding:40px;border-radius:5px;}
+section{padding:60px 20px;text-align:center;}
+/* Add your preferred styling details */
